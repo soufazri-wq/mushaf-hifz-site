@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.1.8-hifz21",
+  "versionCode": 41,
+  "versionName": "1.1.8-hifz22",
   "apkUrl": "https://github.com/soufazri-wq/mushaf-hifz/releases/latest/download/Mushaf-Warsh-Hifz.apk",
-  "notes": "صفحة فتح جديدة مزخرفة بخط القرآن الكريم: رواية ورش عن نافع ورواية حفص عن عاصم."
+  "notes": "أُلغيت صفحة الفتح المصورة، وأصبح تذكير «أعوذ بالله من الشيطان الرجيم» شارة صغيرة كشارة الربع والثمن."
 }
