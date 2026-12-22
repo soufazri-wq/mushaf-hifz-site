@@ -1,6 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.1.8-hifz22",
+  "versionCode": 42,
+  "versionName": "1.1.8-hifz23",
   "apkUrl": "https://github.com/soufazri-wq/mushaf-hifz/releases/latest/download/Mushaf-Warsh-Hifz.apk",
-  "notes": "أُلغيت صفحة الفتح المصورة، وأصبح تذكير «أعوذ بالله من الشيطان الرجيم» شارة صغيرة كشارة الربع والثمن."
+  "notes": "الجديد: تحميل التحديث داخل البرنامج بخط تقدم ونسبة وإلغاء واستئناف عند الانقطاع، ثم التثبيت مباشرة دون الخروج إلى المتصفح.",
+  "apkSize": 102593661,
+  "apkSha256": "9f34923855c8bf9c9c7f85431e3e1b4a7f32bd164792831a99cc08aee4bf03a7"
 }
