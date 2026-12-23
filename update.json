@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.1.8-hifz24",
+  "versionCode": 44,
+  "versionName": "1.2.0",
   "apkUrl": "https://github.com/soufazri-wq/mushaf-hifz/releases/latest/download/Mushaf-Warsh-Hifz.apk",
-  "notes": "إصلاح بطاقة التحديث: الملاحظات تُمرَّر والزران ظاهران دائمًا.",
-  "apkSize": 102593661,
-  "apkSha256": "2eb30a8c19b25f8f69e8e8fb359ea68c07bbc5b305de205a935551d502006e16"
+  "notes": "صار البرنامج خفيفًا: حمّل نسخة ورش أو حفص أو التفسير مرة واحدة، وكل تحديث بعدها صغير.",
+  "apkSize": 5707588,
+  "apkSha256": "4e22b380a9dcb1222bc6dd6f53b4f94715e5cc918337098d62c773105f146e50"
 }
