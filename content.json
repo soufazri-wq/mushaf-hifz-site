@@ -1,0 +1,38 @@
+{
+  "contentVersion": 2,
+  "notes": "",
+  "packs": [
+    {
+      "id": "fonts-warsh",
+      "version": 1,
+      "url": "https://github.com/soufazri-wq/mushaf-hifz/releases/download/v1.2.0/mushaf-fonts-warsh.zip",
+      "bytes": 39917733,
+      "sha256": "c60363f7a5278fe70b50bf65847796a7902c6880e5f8ebd2ada1ae76832e4869",
+      "notes": ""
+    },
+    {
+      "id": "fonts-hafs",
+      "version": 1,
+      "url": "https://github.com/soufazri-wq/mushaf-hifz/releases/download/v1.2.0/mushaf-fonts-hafs.zip",
+      "bytes": 42234919,
+      "sha256": "4fa053117b058c2127d8b6459ad325de73da915e6e85781304845a48b4f398f7",
+      "notes": ""
+    },
+    {
+      "id": "tafsir",
+      "version": 1,
+      "url": "https://github.com/soufazri-wq/mushaf-hifz/releases/download/v1.2.0/mushaf-tafsir.zip",
+      "bytes": 14931125,
+      "sha256": "09081baa3dcce15aae0299bfd2364f2f52deda73fafa7354784a0143c18d5e20",
+      "notes": ""
+    },
+    {
+      "id": "texts",
+      "version": 2,
+      "url": "https://github.com/soufazri-wq/mushaf-hifz/releases/download/v1.2.1/mushaf-texts.zip",
+      "bytes": 540624,
+      "sha256": "b7b200c4e3d6e5a3ecef5fc58ca01ae0cb2189e3d4041788d01a912414170c33",
+      "notes": "الأدعية والأذكار ونصوص المصحف صارت تُحدَّث من داخل البرنامج دون إعادة تثبيت."
+    }
+  ]
+}
